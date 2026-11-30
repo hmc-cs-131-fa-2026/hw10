@@ -41,4 +41,9 @@ steps.
 
 ## Submitting
 
-Upload `HW10.hs` to Gradescope. Commit and push your work to your repo as well.
+```
+./run-tests > testing.log
+```
+
+On Gradescope, paste the entire contents of `testing.log`, upload `HW10.hs`, and answer the short questions. Commit and
+push your work to your repo as well.
